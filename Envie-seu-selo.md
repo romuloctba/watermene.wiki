@@ -6,13 +6,17 @@ Pois então chegou a hora. Você quer contribuir com a cultura mundial, eterniza
 
 1. Cadastro no Github
 Acesse https://github.com e clique em 'Sign Up', no cantinho superior direito, para criar uma conta no GitHub.
-Basta inserir o e-mail, escolher o plano free e pronto. Aí entre no seu e-mail, abra o e-mail que chegou do Github e clique no link de verificação, "Verify email address".
+
+Basta inserir o e-mail, escolher o plano free e pronto. 
+
+Aí entre no seu e-mail, abra o e-mail que chegou do Github e clique no link de verificação, "Verify email address".
+
+----
 
 2. Prepare seu Arquivo
 - Abra [Este Link](https://github.com/romuloctba/watermene/tree/master/assets/img/seals). 
 
 Veja qual é o arquivo com o maior número. 
-
 Hoje é o `seal_53.png`. 
 
 Renomeie o seu selo para seal_xx.png, seguindo a ordem.
