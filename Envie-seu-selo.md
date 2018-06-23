@@ -2,9 +2,11 @@ Pois então chegou a hora. Você quer contribuir com a cultura mundial, eterniza
 
 É bem simples! Tenha seu selo em arquivo .png, com transparência. O arquivo não deve ter um tamanho muito grande, uma imagem de menos de 250px é indicada.
 
+**Você pode ver as instruções em images, clicando aqui: https://imgur.com/a/7lZv9F5**
+
 ### Veja os passos:
 
-> Você pode ver as instruções em images, clicando aqui: https://imgur.com/a/7lZv9F5
+
 
 1. Cadastro no Github
 Acesse https://github.com e clique em 'Sign Up', no cantinho superior direito, para criar uma conta no GitHub.
