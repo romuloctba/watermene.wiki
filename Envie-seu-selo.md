@@ -9,6 +9,7 @@ Pois então chegou a hora. Você quer contribuir com a cultura mundial, eterniza
 
 
 1. Cadastro no Github
+
 Acesse https://github.com e clique em 'Sign Up', no cantinho superior direito, para criar uma conta no GitHub.
 
 Basta inserir o e-mail, escolher o plano free e pronto. 
@@ -26,6 +27,8 @@ Hoje é o `seal_53.png`.
 Renomeie o seu selo para seal_xx.png, seguindo a ordem.
 
 > Você precisa renomear o arquivo que vai enviar para `seal_xx.png`. (Em nosso exemplo seria `seal_54.png`.
+
+------
 
 3. Enviando
 ### Enviar o arquivo de imagem
@@ -45,8 +48,10 @@ Renomeie o seu selo para seal_xx.png, seguindo a ordem.
 - Ao fim da nova linha **não** deve ter vírgula
 - Digite O número do selo e seu nome nas caixinhas embaixo e clique 'Commit Changes'
 
+----
 
-3. **Último** passo: Sumbeta para aprovação!
+
+4. **Último** passo: Sumbeta para aprovação!
 - Clique na Aba 'Pull Requests' e no botão 'New Pull Request'
 - Logo no topo da página, carregará um botão verde. Clique nele, 'Create Pull Request'
 
