@@ -61,4 +61,6 @@ Renomeie o seu selo para seal_xx.png, seguindo a ordem.
 
 > PRONTINHO. Em 3 curtos passos vc aprendeu a editar arquivos .json, copiar repositórios de código e contribuir com a comunidade Open Source. Ah, e submeteu seu selo para o Watermene!
 
-Os admins do repositório vão receber um e-mail e solicitação para aprovar sua alteração. Se tiver algum erro eles podem arrumar, ou pedir que você arrume, mas , se fez tudo certinho, eles aprovam e NA HORA seu selo ficará disponível na página do Watermene!
+Os admins do repositório vão receber um e-mail e solicitação para aprovar sua alteração. Se tiver algum erro eles podem arrumar, ou pedir que você arrume, mas , se fez tudo certinho, eles aprovam e NA HORA* seu selo ficará disponível na página do Watermene!
+
+*demora um pouco
