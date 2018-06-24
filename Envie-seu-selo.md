@@ -7,6 +7,8 @@ Pois então chegou a hora. Você quer contribuir com a cultura mundial, eterniza
 
 **Guia com imagens: https://imgur.com/a/7lZv9F5**
 
+**Super resumo TL;DR**: 'Crie um PR com o selo em png e uma nova linha no seals.json'
+
 
 1. Cadastro no Github
 
