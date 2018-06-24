@@ -2,12 +2,11 @@ Pois então chegou a hora. Você quer contribuir com a cultura mundial, eterniza
 
 É bem simples! Tenha seu selo em arquivo .png, com transparência. O arquivo não deve ter um tamanho muito grande, uma imagem de menos de 250px é indicada.
 
+**Super resumo TL;DR**: 'Crie um PR com o selo em png e uma nova linha no seals.json'
 
 ### Veja os passos:
 
 **Guia com imagens: https://imgur.com/a/7lZv9F5**
-
-**Super resumo TL;DR**: 'Crie um PR com o selo em png e uma nova linha no seals.json'
 
 
 1. Cadastro no Github
